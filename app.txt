@@ -1,2 +1,6 @@
 This is my Git practice project
+<<<<<<< HEAD
 Feature 1 changes
+=======
+Feature 2 changes
+>>>>>>> feature-2
